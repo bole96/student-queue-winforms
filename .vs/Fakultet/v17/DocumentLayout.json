@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65795407-F9BA-4E36-81AA-27674B82D82E}|Fakultet\\Fakultet.csproj|c:\\users\\aleks\\desktop\\aleksa boskovic 334-24\\fakultet\\fakultet\\frmunosstudenata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65795407-F9BA-4E36-81AA-27674B82D82E}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\frmunosstudenata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65795407-F9BA-4E36-81AA-27674B82D82E}|Fakultet\\Fakultet.csproj|c:\\users\\aleks\\desktop\\aleksa boskovic 334-24\\fakultet\\fakultet\\frmskola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65795407-F9BA-4E36-81AA-27674B82D82E}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\frmskola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65795407-F9BA-4E36-81AA-27674B82D82E}|Fakultet\\Fakultet.csproj|c:\\users\\aleks\\desktop\\aleksa boskovic 334-24\\fakultet\\fakultet\\frmunosstudenata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{65795407-F9BA-4E36-81AA-27674B82D82E}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\frmunosstudenata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65795407-F9BA-4E36-81AA-27674B82D82E}|Fakultet\\Fakultet.csproj|c:\\users\\aleks\\desktop\\aleksa boskovic 334-24\\fakultet\\fakultet\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65795407-F9BA-4E36-81AA-27674B82D82E}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65795407-F9BA-4E36-81AA-27674B82D82E}|Fakultet\\Fakultet.csproj|c:\\users\\aleks\\desktop\\aleksa boskovic 334-24\\fakultet\\fakultet\\frmskola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{65795407-F9BA-4E36-81AA-27674B82D82E}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\frmskola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\Fakultet\\Student.cs",
+              "RelativeDocumentMoniker": "Fakultet\\Student.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\Fakultet\\Student.cs",
+              "RelativeToolTip": "Fakultet\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T16:08:02.809Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmUnosStudenata.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\Fakultet\\frmUnosStudenata.cs",
+              "RelativeDocumentMoniker": "Fakultet\\frmUnosStudenata.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\Fakultet\\frmUnosStudenata.cs",
+              "RelativeToolTip": "Fakultet\\frmUnosStudenata.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwBcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T16:22:18.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmUnosStudenata.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\Fakultet\\frmUnosStudenata.cs",
+              "RelativeDocumentMoniker": "Fakultet\\frmUnosStudenata.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\Fakultet\\frmUnosStudenata.cs [Design]",
+              "RelativeToolTip": "Fakultet\\frmUnosStudenata.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T16:14:27.666Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmSkola.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\Fakultet\\frmSkola.cs",
+              "RelativeDocumentMoniker": "Fakultet\\frmSkola.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\Fakultet\\frmSkola.cs",
+              "RelativeToolTip": "Fakultet\\frmSkola.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T16:20:31.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmSkola.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\Fakultet\\frmSkola.cs",
+              "RelativeDocumentMoniker": "Fakultet\\frmSkola.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\Aleksa Boskovic 334-24\\Fakultet\\Fakultet\\frmSkola.cs [Design]",
+              "RelativeToolTip": "Fakultet\\frmSkola.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T16:07:51.428Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
